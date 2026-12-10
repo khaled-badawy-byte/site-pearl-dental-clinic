@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة اللؤلؤة لطب الأسنان</title>
+    <style>
+        :root {
+            --primary: #0077b6;
+            --secondary: #00b4d8;
+            --accent: #90e0ef;
+            --dark: #03045e;
+            --light: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav {
+            display: none;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--primary);
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        .section {
+            padding: 3rem 1.5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--primary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .service-card svg {
+            width: 50px;
+            height: 50px;
+            fill: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                display: flex;
+                gap: 20px;
+            }
+            nav a {
+                text-decoration: none;
+                color: var(--dark);
+                font-weight: 500;
+            }
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .hero {
+                padding: 6rem 1.5rem;
+            }
+            .container {
+                max-width: 1100px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+                <path d="M12,2C15.31,2 18,4.66 18,7.95C18,12.41 12,19 12,19C12,19 6,12.41 6,7.95C6,4.66 8.69,2 12,2M12,6A2,2 0 0,0 10,8A2,2 0 0,0 12,10A2,2 0 0,0 14,8A2,2 0 0,0 12,6Z" />
+            </svg>
+            <span>عيادة اللؤلؤة</span>
+        </div>
+        <nav>
+            <a href="#services">خدماتنا</a>
+            <a href="#about">عن العيادة</a>
+            <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>ابتسامتك هي سر جمالك</h1>
+            <p>نقدم لك أفضل خدمات طب الأسنان بأحدث التقنيات العالمية وبأيدي أمهر الأطباء لضمان راحتك وجمال ابتسامتك.</p>
+            <a href="#contact" class="btn">احجز موعدك الآن</a>
+        </div>
+    </section>
+
+    <section id="services" class="section container">
+        <h2 class="section-title">خدماتنا المتميزة</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6Z"/></svg>
+                <h3>تبييض الأسنان</h3>
+                <p>استعد بياض أسنانك الناصع في جلسة واحدة فقط بأحدث تقنيات الليزر.</p>
+            </div>
+            <div class="service-card">
+                <svg viewBox="0 0 24 24"><path d="M19,3H5C3.89,3 3,3.89 3,5V19C3,20.11 3.89,21 5,21H19C20.11,21 21,20.11 21,19V5C21,3.89 20.11,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z"/></svg>
+                <h3>زراعة الأسنان</h3>
+                <p>حلول دائمة وآمنة لتعويض الأسنان المفقودة بأجود الخامات الألمانية.</p>
+            </div>
+            <div class="service-card">
+                <svg viewBox="0 0 24 24"><path d="M12,2L4.5,20.29L5.21,21L12,18L18.79,21L19.5,20.29L12,2Z"/></svg>
+                <h3>تقويم الأسنان</h3>
+                <p>نقدم التقويم الشفاف والعادي لتعديل اصطفاف أسنانك بشكل مثالي.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section" style="background-color: var(--accent);">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title">لماذا تختارنا؟</h2>
+            <p style="max-width: 800px; margin: 0 auto;">في عيادة اللؤلؤة، نجمع بين الخبرة الطبية والراحة النفسية. نستخدم أحدث أجهزة التعقيم والتشخيص الرقمي لضمان أعلى مستويات الجودة والسلامة لمرضانا.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section container">
+        <h2 class="section-title">احجز موعدك</h2>
+        <div class="contact-form">
+            <form onsubmit="event.preventDefault(); alert('تم استلام طلبك بنجاح، سنتصل بك قريباً!');">
+                <div class="form-group">
+                    <label>الاسم الكامل</label>
+                    <input type="text" placeholder="أدخل اسمك" required>
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف</label>
+                    <input type="tel" placeholder="05xxxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label>نوع الخدمة</label>
+                    <select style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px;">
+                        <option>كشف عام</option>
+                        <option>تبييض</option>
+                        <option>زراعة</option>
+                        <option>تقويم</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">إرسال الطلب</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2023 عيادة اللؤلؤة لطب الأسنان - جميع الحقوق محفوظة</p>
+        <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.7;">العنوان: شارع الصحة، حي الأمل، المدينة</p>
+    </footer>
+
+</body>
+</html>
