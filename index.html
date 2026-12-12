@@ -236,33 +236,50 @@
     <section id="contact" class="section container">
         <h2 class="section-title">احجز موعدك</h2>
         <div class="contact-form">
-            <form onsubmit="event.preventDefault(); alert('تم استلام طلبك بنجاح، سنتصل بك قريباً!');">
+            <form id="bookForm">
                 <div class="form-group">
-                    <label>الاسم الكامل</label>
-                    <input type="text" placeholder="أدخل اسمك" required>
+                    <label for="bname">الاسم الكامل</label>
+                    <input id="bname" type="text" placeholder="أدخل اسمك" required>
                 </div>
                 <div class="form-group">
-                    <label>رقم الهاتف</label>
-                    <input type="tel" placeholder="05xxxxxxxx" required>
+                    <label for="bphone">رقم الهاتف</label>
+                    <input id="bphone" type="tel" placeholder="05xxxxxxxx" required>
                 </div>
                 <div class="form-group">
-                    <label>نوع الخدمة</label>
-                    <select style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px;">
+                    <label for="bservice">نوع الخدمة</label>
+                    <select id="bservice" style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px;">
                         <option>كشف عام</option>
                         <option>تبييض</option>
                         <option>زراعة</option>
                         <option>تقويم</option>
                     </select>
                 </div>
-                <button type="submit" class="submit-btn">إرسال الطلب</button>
+                <button type="submit" class="submit-btn">إرسال الطلب على واتساب</button>
+                <p style="margin-top: 12px; font-size: 0.9rem; line-height: 1.7; color: #555;">
+                    الطلب بيتبعت على واتساب العيادة. لما تدوس إرسال هيفتح واتساب برسالة فيها بياناتك جاهزة، ابعت الرسالة والعيادة ترد عليك.
+                </p>
+                <p style="margin-top: 8px; font-size: 0.9rem;">
+                    <a href="https://wa.me/201270347939" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">أو كلّمنا على واتساب على طول</a>
+                </p>
             </form>
         </div>
     </section>
 
     <footer>
-        <p>© 2023 عيادة اللؤلؤة لطب الأسنان - جميع الحقوق محفوظة</p>
+        <p>© 2026 عيادة اللؤلؤة لطب الأسنان - جميع الحقوق محفوظة</p>
         <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.7;">العنوان: شارع الصحة، حي الأمل، المدينة</p>
     </footer>
 
+
+    <script>
+        document.getElementById('bookForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var name = document.getElementById('bname').value.trim();
+            var phone = document.getElementById('bphone').value.trim();
+            var service = document.getElementById('bservice').value;
+            var msg = 'حجز موعد\nالاسم: ' + name + '\nرقم الهاتف: ' + phone + '\nالخدمة: ' + service;
+            window.open('https://wa.me/201270347939?text=' + encodeURIComponent(msg), '_blank');
+        });
+    </script>
 </body>
 </html>
